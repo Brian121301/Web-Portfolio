@@ -1,6 +1,7 @@
-"use client"
-import React from 'react'
-import Image from 'next/image'
+"use client";
+
+import React from "react";
+import Image from "next/image";
 
 const ExperienceSection = () => {
   return (
@@ -12,49 +13,64 @@ const ExperienceSection = () => {
               Experience
             </h2>
           </div>
-          <div className='flex flex-row space-x-10'>
+
+          <div className="flex flex-row space-x-10">
             <div className="space-y-2 my-2 text-md bg-clip-text text-transparent bg-gradient-to-r from-[#a2d6e5] to-[#bdb8b8]">
-              <h4>
-                <b>Paycom</b>
-              </h4>
               <h6>
-                <b>Software Developer II</b>
+                <b>Paycom - Software Developer II</b>
               </h6>
-              <h6>
-                March 2025 - Present
-              </h6>
-              <ul className="list-disc pl-2 text-white">
+
+              <h6>March 2025 - June 2026</h6>
+
+              <ul className="list-disc pl-5 text-white space-y-2">
                 <li>
-                  Built and enhanced scalable CRM systems used by marketing and
-                  sales teams, delivering full-stack features that improved
-                  internal workflows and data visibility
+                  Modernized Marketing Inbound Forms 2.0, rebuilding a legacy
+                  internal CRM application across the frontend and backend and
+                  delivering the redesigned application to production for Sales
+                  and Marketing teams.
                 </li>
+
                 <li>
-                  Integrated third-party business platforms and internal systems 
-                  to support high-volume operational reporting and activity tracking
+                  Built React-based interfaces, REST APIs, workflow automation,
+                  and reusable backend services while collaborating directly
+                  with stakeholders to translate business requirements into
+                  production-ready features.
                 </li>
-                <li>  
-                  Developed dynamic UI components and RESTful backend APIs to
-                  support reporting, workflow automation, and real-time data
-                  management
-                </li>
+
                 <li>
-                  Designed reusable backend systems and optimized complex SQL
-                  queries to improve application performance, scalability, and
-                  maintainability across multiple CRM features
+                  Integrated Salesloft and LinkedIn with internal CRM systems,
+                  developing API integrations, database queries, and UI
+                  components to centralize lead and team activity.
                 </li>
+
                 <li>
-                  Partnered directly with stakeholders and cross-functional
-                  teams to define requirements, iterate on solutions, and
-                  deliver production-ready enhancements aligned with business
-                  needs and user feedback
+                  Optimized complex SQL queries spanning 20+ table joins and
+                  hundreds of thousands of records by redesigning joins, adding
+                  targeted indexes, and introducing subqueries, reducing
+                  production page load times from several minutes to under 5
+                  seconds.
+                </li>
+
+                <li>
+                  Redesigned third-party data relationships to handle changing
+                  external identifiers, resolving integration failures and
+                  reducing affected query execution times from several minutes
+                  to approximately 5–7 seconds.
+                </li>
+
+                <li>
+                  Contributed to an AI-assisted feature flag removal solution
+                  that identified and safely removed targeted feature flag code
+                  across a large production codebase, automating a previously
+                  manual code-maintenance process.
                 </li>
               </ul>
             </div>
+
             <div className="mr-6">
               <Image
                 src="/images/paycomLogo.png"
-                className='rounded-full'
+                className="rounded-full"
                 width={500}
                 height={500}
                 alt="Paycom Logo"
