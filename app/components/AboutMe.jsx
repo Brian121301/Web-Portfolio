@@ -88,17 +88,17 @@ const AboutMe = () => {
             <p>
               Hi, I’m Brian Najera Gonzales, a Software Developer with a
               Computer Science degree from the University of North Texas and
-              professional experience building and modernizing internal
-              applications at Paycom.
+              professional experience building full-stack applications, backend
+              services, and cloud-based solutions.
             </p>
             <p>
-              During my time at Paycom, I worked on full-stack applications used
-              by Sales and Marketing teams, including modernizing a legacy CRM
-              application, building REST APIs and reusable backend services,
-              integrating third-party platforms, and optimizing complex SQL
-              queries across large datasets. I also contributed to an
-              AI-assisted solution for automating feature flag removal across a
-              large production codebase.
+              Throughout my career, I've worked on modernizing legacy
+              applications, developing REST APIs and microservices, integrating
+              third-party platforms, and optimizing database performance. Most
+              recently, I've been working with technologies like Python, AWS,
+              and Amazon Bedrock to integrate AI capabilities into internal
+              applications, build backend agents, and improve application
+              monitoring through distributed tracing and observability.
             </p>
             <p>
               I have experience working with technologies including TypeScript,
@@ -108,11 +108,11 @@ const AboutMe = () => {
               me to learn new technologies and strengthen my skills across
               frontend, backend, and cloud development.
             </p>
-            <p>
+            {/* <p>
               My role at Paycom ended in June 2026 as part of a layoff, and I’m
               currently open to new software engineering opportunities where I
               can continue growing as a developer.
-            </p>
+            </p> */}
             <p>
               I’m always eager to tackle new challenges, so feel free to check
               out my work and reach out!
